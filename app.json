@@ -1,0 +1,33 @@
+{
+  "id": "garage",
+  "recipe": "garage-v1",
+  "version": "2.6.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-garage#readme",
+  "official": "https://garagehq.deuxfleurs.fr/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Garage S3",
+      "auth": "Deuxfleurs and Garage contributors",
+      "descript": "Store objects on the NAS through an S3-compatible endpoint backed by a single Garage node.",
+      "important": "Follow the setup guide to initialize the layout, bucket and access key before connecting a client to port 19274.",
+      "release_note": "Initial TOS package based on Garage 2.6.0."
+    },
+    "zh-cn": {
+      "name": "Garage S3",
+      "auth": "Deuxfleurs 及 Garage 贡献者",
+      "descript": "通过单节点 Garage 提供的 S3 兼容端点，将对象存储在 NAS 上。",
+      "important": "请按使用说明初始化节点布局、存储桶和访问密钥，再通过 19274 端口连接客户端。",
+      "release_note": "基于 Garage 2.6.0 的首个 TOS 版本。"
+    },
+    "zh-hk": {
+      "name": "Garage S3",
+      "auth": "Deuxfleurs 及 Garage 貢獻者",
+      "descript": "透過單節點 Garage 提供的 S3 相容端點，將物件儲存在 NAS 上。",
+      "important": "請按使用說明初始化節點配置、儲存貯體和存取金鑰，再透過 19274 連接埠連接用戶端。",
+      "release_note": "以 Garage 2.6.0 為基礎的首個 TOS 版本。"
+    }
+  }
+}
